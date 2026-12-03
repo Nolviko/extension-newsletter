@@ -1,0 +1,24 @@
+{
+  "tables": {
+    "campaigns": {
+      "id": "string",
+      "subject": "string",
+      "body": "text",
+      "audience": "text",
+      "status": "string",
+      "cursor_id": "bigint",
+      "total": "integer",
+      "sent": "integer",
+      "failed": "integer",
+      "streak": "integer",
+      "note": "string",
+      "hour_at": "bigint",
+      "hour_sent": "integer",
+      "created_at": "bigint"
+    },
+    "optouts": {
+      "user_id": "bigint",
+      "created_at": "bigint"
+    }
+  }
+}
